@@ -22,6 +22,12 @@ hl.config({
   },
 
   decoration = {
+    -- Glass panes: rounded, and translucent enough for the blur behind to show.
+    rounding = 17,
+    active_opacity = 0.93,
+    inactive_opacity = 0.90,
+    fullscreen_opacity = 1.0,
+
     -- Focus reads as depth: the focused pane floats on a deep shadow,
     -- the rest lie nearly flat on the wallpaper.
     shadow = {
@@ -49,10 +55,6 @@ hl.config({
     },
   },
 })
-
--- Terminals do their own background alpha (foot.ini), so keep the window itself
--- fully opaque: text never fades with the glass.
-o.window({ tag = "terminal" }, { opacity = "1.0 override 1.0 override" })
 
 -- Blur behind Omarchy shell surfaces; ignore_alpha skips fully clear pixels
 -- (shadows, rounded-corner gutters) so they don't get a blurred box.
