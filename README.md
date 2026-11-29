@@ -1,5 +1,7 @@
 # Frost for Omarchy
 
+> Part of [Frost for Omarchy](https://github.com/Kashif-Kamran/omarchy-frost), which installs the theme, notch, notifications and lock screen in one go.
+
 Frosted graphite glass over soft aurora wallpapers. Translucent, blurred surfaces with a
 cool blue-graphite tint, a light specular edge on window borders, and high-contrast text so
 the glass never costs legibility.
