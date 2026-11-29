@@ -1,17 +1,17 @@
-# Frost for Omarchy
+# Graphite Glass for Omarchy
 
-> Part of [Frost for Omarchy](https://github.com/Kashif-Kamran/omarchy-frost), which installs the theme, notch, notifications and lock screen in one go.
+> Part of [Graphite Glass for Omarchy](https://github.com/Kashif-Kamran/omarchy-graphite-glass), which installs the theme, notch, notifications and lock screen in one go.
 
 Frosted graphite glass over soft aurora wallpapers. Translucent, blurred surfaces with a
 cool blue-graphite tint, a light specular edge on window borders, and high-contrast text so
 the glass never costs legibility.
 
-![Frost](preview.png)
+![Graphite Glass](preview.png)
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/Kashif-Kamran/omarchy-frost-theme
+omarchy theme install https://github.com/Kashif-Kamran/omarchy-graphite-glass-theme
 ```
 
 ## What's inside
@@ -35,14 +35,14 @@ and shadows live in `hyprland.lua`, and `foot.ini` is regenerated without transl
 To get the full look, download the Hyprland file:
 
 ```bash
-curl -fsSLo ~/.config/hypr/frost.lua https://raw.githubusercontent.com/Kashif-Kamran/omarchy-frost-theme/main/hyprland.lua
+curl -fsSLo ~/.config/hypr/graphite-glass.lua https://raw.githubusercontent.com/Kashif-Kamran/omarchy-graphite-glass-theme/main/hyprland.lua
 ```
 
 Then add this at the end of `~/.config/hypr/hyprland.lua` (after `require("hypr.looknfeel")`,
 so the theme wins over your own borders and blur):
 
 ```lua
-dofile(os.getenv("HOME") .. "/.config/hypr/frost.lua")
+dofile(os.getenv("HOME") .. "/.config/hypr/graphite-glass.lua")
 ```
 
 For the translucent terminal, add `alpha=0.58` under `[colors-dark]` in `~/.config/foot/foot.ini`.
