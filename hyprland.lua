@@ -1,4 +1,4 @@
--- Glasshouse: frosted glass windows with a light specular edge.
+-- Frost: frosted glass windows with a light specular edge.
 -- Omarchy loads a theme's hyprland.lua with its defaults (default/hypr/omarchy.lua).
 
 -- Bright hairline that fades across the window, like light catching a glass edge.

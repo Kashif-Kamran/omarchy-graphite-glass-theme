@@ -1,4 +1,4 @@
-# Glasshouse: frosted surfaces. Hyprland blurs these layers (see hyprland.lua),
+# Frost: frosted surfaces. Hyprland blurs these layers (see hyprland.lua),
 # so alphas here set how much of the wallpaper glows through.
 # Omarchy shell surfaces. Colors derive from colors.toml; sizes and the
 # typographic scale come from the keys below. Themes can ship

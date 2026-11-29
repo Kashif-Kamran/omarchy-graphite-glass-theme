@@ -1,15 +1,15 @@
-# Glasshouse for Omarchy
+# Frost for Omarchy
 
 Frosted graphite glass over soft aurora wallpapers. Translucent, blurred surfaces with a
 cool blue-graphite tint, a light specular edge on window borders, and high-contrast text so
 the glass never costs legibility.
 
-![Glasshouse](preview.png)
+![Frost](preview.png)
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/Kashif-Kamran/omarchy-glasshouse-theme
+omarchy theme install https://github.com/Kashif-Kamran/omarchy-frost-theme
 ```
 
 ## What's inside
@@ -33,23 +33,23 @@ and shadows live in `hyprland.lua`, and `foot.ini` is regenerated without transl
 To get the full look, download the Hyprland file:
 
 ```bash
-curl -fsSLo ~/.config/hypr/glasshouse.lua https://raw.githubusercontent.com/Kashif-Kamran/omarchy-glasshouse-theme/main/hyprland.lua
+curl -fsSLo ~/.config/hypr/frost.lua https://raw.githubusercontent.com/Kashif-Kamran/omarchy-frost-theme/main/hyprland.lua
 ```
 
 Then add this at the end of `~/.config/hypr/hyprland.lua` (after `require("hypr.looknfeel")`,
 so the theme wins over your own borders and blur):
 
 ```lua
-dofile(os.getenv("HOME") .. "/.config/hypr/glasshouse.lua")
+dofile(os.getenv("HOME") .. "/.config/hypr/frost.lua")
 ```
 
 For the translucent terminal, add `alpha=0.58` under `[colors-dark]` in `~/.config/foot/foot.ini`.
 
 ## Pairs with
 
-- omarchy-notch (coming soon): a Dynamic-Island bar with a side panel for batteries,
+- [omarchy-notch](https://github.com/Kashif-Kamran/omarchy-notch): a Dynamic-Island bar with a side panel for batteries,
   system stats and grouped notifications
-- omarchy-glass-lock (coming soon): a blurred-wallpaper lock screen
+- [omarchy-glass-lock](https://github.com/Kashif-Kamran/omarchy-glass-lock): a blurred-wallpaper lock screen
 
 ## License
 
