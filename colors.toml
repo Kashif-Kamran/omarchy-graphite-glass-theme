@@ -1,0 +1,38 @@
+mode = "dark"
+
+# Glasshouse: frosted graphite glass over soft aurora wallpapers.
+# Surfaces are a cool blue-graphite tint; text stays high-contrast so
+# translucency never costs legibility.
+
+accent = "#8cc4ff"
+selection = "#33405c"
+muted = "#5b6478"
+
+selection_background = "#33405c"
+selection_foreground = "#f5f7fb"
+
+background = "#141821"
+dark_background = "#10131a"
+darker_background = "#0b0e14"
+lighter_background = "#232836"
+
+foreground = "#e6eaf2"
+dark_foreground = "#8a93a6"
+light_foreground = "#c9cfdb"
+bright_foreground = "#f5f7fb"
+
+red = "#ff8a8a"
+yellow = "#f5d58a"
+orange = "#ffb084"
+green = "#9be3a8"
+cyan = "#86e0e0"
+blue = "#8cc4ff"
+magenta = "#d3a8ff"
+brown = "#a3826a"
+
+bright_red = "#ffa8a8"
+bright_yellow = "#fae3a8"
+bright_green = "#b6edc0"
+bright_cyan = "#a6ebeb"
+bright_blue = "#aed5ff"
+bright_magenta = "#e2c2ff"

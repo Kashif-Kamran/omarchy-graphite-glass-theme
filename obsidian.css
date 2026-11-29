@@ -1,0 +1,116 @@
+/* Glasshouse for Obsidian. Omarchy copies this into every vault as the
+ * "Omarchy" theme. Hyprland fades the window (Electron can't make only its
+ * background transparent), so text stays near-white and colour does the work. */
+
+.theme-dark {
+  /* Surfaces: graphite glass, side panels a step deeper than the page */
+  --background-primary: #141821;
+  --background-primary-alt: #1d222e;
+  --background-secondary: #10131a;
+  --background-secondary-alt: #0b0e14;
+  --background-modifier-border: rgba(255, 255, 255, 0.08);
+  --background-modifier-border-hover: rgba(255, 255, 255, 0.14);
+  --background-modifier-border-focus: rgba(140, 196, 255, 0.5);
+  --background-modifier-hover: rgba(255, 255, 255, 0.05);
+  --background-modifier-active-hover: rgba(140, 196, 255, 0.14);
+  --background-modifier-form-field: rgba(255, 255, 255, 0.04);
+  --divider-color: rgba(255, 255, 255, 0.07);
+  --titlebar-background: #10131a;
+  --titlebar-background-focused: #10131a;
+  --tab-container-background: #10131a;
+  --ribbon-background: #0b0e14;
+  --status-bar-background: #10131a;
+  --status-bar-border-color: rgba(255, 255, 255, 0.06);
+  --modal-background: #181d28;
+  --modal-border-color: rgba(255, 255, 255, 0.12);
+  --prompt-border-color: rgba(255, 255, 255, 0.12);
+  --shadow-s: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-l: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 18px 44px rgba(0, 0, 0, 0.5);
+
+  /* Text: bright enough to survive the window fade */
+  --text-normal: #eef1f7;
+  --text-muted: #b4bccc;
+  --text-faint: #8a93a6;
+  --text-on-accent: #10131a;
+  --text-selection: rgba(140, 196, 255, 0.28);
+  --text-highlight-bg: rgba(245, 213, 138, 0.28);
+
+  /* Accent: ice blue */
+  --color-accent: #8cc4ff;
+  --color-accent-1: #aed5ff;
+  --color-accent-2: #c8e2ff;
+  --text-accent: #8cc4ff;
+  --text-accent-hover: #aed5ff;
+  --interactive-accent: #8cc4ff;
+  --interactive-accent-hover: #aed5ff;
+  --link-color: #8cc4ff;
+  --link-color-hover: #aed5ff;
+  --link-external-color: #86e0e0;
+  --link-unresolved-color: #d3a8ff;
+  --link-unresolved-opacity: 0.8;
+
+  /* Aurora hues */
+  --color-red: #ff8a8a;
+  --color-orange: #ffb084;
+  --color-yellow: #f5d58a;
+  --color-green: #9be3a8;
+  --color-cyan: #86e0e0;
+  --color-blue: #8cc4ff;
+  --color-purple: #d3a8ff;
+  --color-pink: #ffa8c8;
+  --text-error: #ff8a8a;
+  --text-success: #9be3a8;
+  --text-warning: #f5d58a;
+
+  /* Headings: one aurora colour per level */
+  --h1-color: #8cc4ff;
+  --h2-color: #d3a8ff;
+  --h3-color: #86e0e0;
+  --h4-color: #f5d58a;
+  --h5-color: #ffb084;
+  --h6-color: #b4bccc;
+  --inline-title-color: #f5f7fb;
+
+  /* Code, tags, checkboxes, quotes */
+  --code-background: rgba(255, 255, 255, 0.05);
+  --code-normal: #e6eaf2;
+  --code-comment: #76809a;
+  --code-keyword: #d3a8ff;
+  --code-function: #8cc4ff;
+  --code-string: #9be3a8;
+  --code-value: #ffb084;
+  --code-property: #86e0e0;
+  --code-tag: #ff8a8a;
+  --code-operator: #aed5ff;
+  --code-punctuation: #b4bccc;
+  --tag-color: #86e0e0;
+  --tag-color-hover: #a6ebeb;
+  --tag-background: rgba(134, 224, 224, 0.12);
+  --tag-background-hover: rgba(134, 224, 224, 0.2);
+  --checkbox-color: #8cc4ff;
+  --checkbox-color-hover: #aed5ff;
+  --checkbox-border-color: #8a93a6;
+  --checklist-done-color: #8a93a6;
+  --blockquote-border-color: #d3a8ff;
+  --hr-color: rgba(255, 255, 255, 0.1);
+  --list-marker-color: #8cc4ff;
+  --table-border-color: rgba(255, 255, 255, 0.08);
+  --table-header-background: rgba(255, 255, 255, 0.04);
+
+  /* Graph: nodes glow in the palette */
+  --graph-line: rgba(255, 255, 255, 0.12);
+  --graph-node: #8cc4ff;
+  --graph-node-unresolved: #5b6478;
+  --graph-node-focused: #f5f7fb;
+  --graph-node-tag: #86e0e0;
+  --graph-node-attachment: #9be3a8;
+}
+
+/* Active tab and file: a lit edge, like the focused window border */
+.theme-dark .workspace-tab-header.is-active {
+  box-shadow: inset 0 2px 0 var(--color-accent);
+}
+.theme-dark .nav-file-title.is-active {
+  background: rgba(140, 196, 255, 0.14);
+  color: var(--text-normal);
+}
